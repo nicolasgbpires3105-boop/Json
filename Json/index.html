@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recuperação Contínua — JS Web, API, JSON, Storage e Módulos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <h1>Recuperação Contínua — JavaScript Web</h1>
+    <p>Demonstração prática de DOM, Assincronia/API, JSON, Web Storage e Módulos</p>
+  </header>
+
+  <main class="container">
+    <!-- JSON + Web Storage -->
+    <section class="card" id="secao-json">
+      <h2>1. JSON na Prática + Web Storage</h2>
+      <p>
+        <strong>JSON</strong> é um formato de texto leve (chaves e textos entre aspas duplas).
+        Use <code>JSON.parse()</code> para converter texto em objeto JS e
+        <code>JSON.stringify()</code> para converter objeto JS em texto (envio ou <code>localStorage</code>).
+      </p>
+
+      <label for="input-json">Texto JSON de entrada:</label>
+      <textarea id="input-json" rows="3">{"nome":"Lucas","curso":"JS Web","notas":[8,9]}</textarea>
+
+      <div class="acoes">
+        <button id="btn-processar-json" type="button">Converter, adicionar nota 10 e salvar</button>
+        <button id="btn-limpar-storage" type="button" class="secundario">Limpar localStorage</button>
+      </div>
+
+      <div id="saida-json" class="resultado">Aguardando conversão...</div>
+      <img src="img/Json img.jfif"Exemplo visual de JSON" class="img-apoio" />
+    </section>
+
+    <!-- Assincronia + API -->
+    <section class="card" id="secao-api">
+      <h2>2. Assincronia e Consumo de API</h2>
+      <p>
+        Requisições assíncronas com <code>async/await</code> e <code>fetch()</code> buscam dados
+        sem travar a tela e já convertem a resposta JSON em objeto JS.
+      </p>
+
+      <div class="acoes">
+        <button id="btn-buscar-api" type="button">Buscar usuário na API</button>
+      </div>
+
+      <div id="saida-api" class="resultado">Clique para simular/executar uma requisição...</div>
+      <img src="img/API.png" alt="Fluxo de API e assincronia" class="img-apoio" />
+    </section>
+
+    <!-- DOM -->
+    <section class="card" id="secao-dom">
+      <h2>3. Manipulação da Árvore DOM</h2>
+      <p>
+        A <strong>DOM</strong> representa o HTML como uma árvore de nós que o JavaScript seleciona,
+        altera e observa com eventos.
+      </p>
+      <img src="img/DOM.png" alt="Representação da árvore DOM" class="img-apoio" />
+    </section>
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
